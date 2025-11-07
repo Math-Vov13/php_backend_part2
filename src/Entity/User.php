@@ -72,6 +72,6 @@ class User implements UserInterface, PasswordAuthenticatedUserInterface
 
     public function eraseCredentials(): void
     {
-        // Nettoyer les données sensibles temporaires si nécessaire
+        // Enleve les données si besoin
     }
 }

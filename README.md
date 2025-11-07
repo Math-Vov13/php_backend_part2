@@ -25,6 +25,9 @@ cd f1-infractions-api
 ### 2. Installer les dépendances
 ```bash
 composer install
+
+# Si vous obtenez des erreurs, assurez-vous d'avoir PHP 8.1+ et Composer installés
+# Vérifier: php -v && composer --version
 ```
 
 ### 3. Configuration de la base de données
