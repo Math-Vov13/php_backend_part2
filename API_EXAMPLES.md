@@ -150,30 +150,3 @@ curl -X POST http://localhost:8000/api/infraction \
 ```
 
 Le pilote passera automatiquement en statut "suspendu" si ses points tombent en dessous de 1.
-
-## Codes de réponse HTTP
-
-- `200 OK` - Requête réussie
-- `201 Created` - Ressource créée avec succès
-- `400 Bad Request` - Erreur dans les données envoyées
-- `401 Unauthorized` - Token manquant ou invalide
-- `403 Forbidden` - Permissions insuffisantes (besoin de ROLE_ADMIN)
-- `404 Not Found` - Ressource non trouvée
-- `500 Internal Server Error` - Erreur serveur
-
-## Tests avec Postman
-
-Vous pouvez importer cette collection dans Postman :
-
-1. Créer une variable d'environnement `base_url` = `http://localhost:8000`
-2. Créer une variable d'environnement `token` qui sera remplie automatiquement après le login
-3. Utiliser `{{base_url}}` et `Bearer {{token}}` dans vos requêtes
-
-## Notes importantes
-
-- Seuls les utilisateurs avec le rôle `ROLE_ADMIN` peuvent créer des infractions
-- Seuls les utilisateurs avec le rôle `ROLE_ADMIN` peuvent modifier les pilotes d'une écurie
-- Tous les utilisateurs authentifiés peuvent consulter les données
-- Les tokens JWT expirent après 1 heure (3600 secondes)
-- Les dates doivent être au format `Y-m-d` (ex: 2024-11-07)
-- Les IDs doivent être des entiers positifs

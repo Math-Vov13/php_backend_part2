@@ -12,12 +12,9 @@ use Symfony\Component\Security\Http\Attribute\CurrentUser;
 class AuthController extends AbstractController
 {
     /**
-     * Point d'entrée pour l'authentification JWT
+     * Controller JWT
      * 
-     * Cette route gère la connexion et retourne un token JWT
-     * Le token est généré automatiquement par LexikJWTAuthenticationBundle
-     * 
-     * @param User|null $user L'utilisateur authentifié (injecté automatiquement)
+     * @param User|null $user
      * @return JsonResponse
      */
     #[Route('/api/login', name: 'api_login', methods: ['POST'])]
@@ -29,8 +26,6 @@ class AuthController extends AbstractController
             ], Response::HTTP_UNAUTHORIZED);
         }
 
-        // Le token JWT est automatiquement ajouté à la réponse
-        // par le success_handler configuré dans security.yaml
         return $this->json([
             'user' => $user->getUserIdentifier(),
             'roles' => $user->getRoles(),

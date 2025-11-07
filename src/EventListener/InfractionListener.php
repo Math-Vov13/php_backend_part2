@@ -18,7 +18,7 @@ class InfractionListener
 
     /**
      * Se déclenche après l'ajout d'une infraction
-     * Vérifie si le pilote doit être suspendu
+     * Vérifie si le pilote doit être suspendu (au bout de 0 point de licence)
      */
     public function postPersist(PostPersistEventArgs $args): void
     {
@@ -45,7 +45,7 @@ class InfractionListener
     }
 
     /**
-     * Suspend le pilote
+     * Suspendre le pilote
      */
     private function suspendPilote(Pilote $pilote, PostPersistEventArgs $args): void
     {

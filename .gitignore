@@ -20,7 +20,3 @@
 .idea/
 .vscode/
 .DS_Store
-
-*.md
-.env
-Makefile

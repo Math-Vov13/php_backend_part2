@@ -2,7 +2,7 @@
     "name": "f1/infractions-api",
     "type": "project",
     "description": "API de gestion des infractions en Formule 1",
-    "license": "proprietary",
+    "license": "",
     "minimum-stability": "stable",
     "prefer-stable": true,
     "require": {
