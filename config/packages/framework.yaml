@@ -1,0 +1,28 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+    http_method_override: false
+    handle_all_throwables: true
+    php_errors:
+        log: true
+    
+    serializer:
+        enabled: true
+        mapping:
+            paths: ['%kernel.project_dir%/config/serialization']
+    
+    validation:
+        enabled: true
+        email_validation_mode: html5
+    
+    property_access:
+        enabled: true
+
+when@dev:
+    framework:
+        router:
+            strict_requirements: true
+
+when@prod:
+    framework:
+        router:
+            strict_requirements: null

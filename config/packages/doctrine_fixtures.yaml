@@ -1,0 +1,7 @@
+when@dev:
+    doctrine_fixtures:
+        enabled: true
+
+when@test:
+    doctrine_fixtures:
+        enabled: true
